@@ -26,5 +26,6 @@ If you want to support "The Coding Army", a small donation always is welcome (ev
 * ETP MAqweESXFDSsv266d65FVeiDrZLAjc2cRC
 * LTC LSu5n19wLvwARXvzhFhLrbjEeGKtL5WtN8
 * LUX LbmXQL2sSMnb5ifs1dJ1zuVgK6FAPfT6Nw
+* POLIS PXd6xfeysPi1JxQXPc32WyhF6iqZHu35Ba
 * TRTT TAxb21UHqD5q9xmbhwnDxEx1dVRFcDEzyY
 * ZEC t1XKmfkXVU8bcXPGaXiYkTXqbyvSVUZ4CsZ
