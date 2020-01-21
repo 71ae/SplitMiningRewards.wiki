@@ -4,7 +4,7 @@
 
 Functions are little machines made of code that do specific things. They are the essential component parts of programs. Large programs normally consist of many functions that work together. A useful analogy is that just like a car is made of lots of different component parts that each do a specific thing, e.g. the engine that drives the car forwards, the headlights which light up the road, the switches and motors which open and close the windows, the cooling system that cools the engine etc, a program can be made of lots of different parts which each have a specific task to execute.
 
-	Since this smart contract we’re building is a very small program, it may only consist of one function, such as in the proposal above.
+	Since this smart contract we're building is a very small program, it may only consist of one function, such as in the proposal above.
 
 	Functions typically run linearly. They have a starting point and a finish point, and they work by executing one command after the other. Each command does a specific thing, e.g. writing something on the screen or storing a piece of data in a variable. Running a function means starting it, making it start doing its work by executing the commands it is made of one after the other.
 
@@ -14,9 +14,17 @@ Functions are little machines made of code that do specific things. They are the
 
 A variable is an object in which data can be stored. The data stored in a variable is called the variable's value. The variable's value can normally be changed, and sometimes variables can even have no value at all, meaning they contain no data. Functions use variables to do the work they need to do. A global variable is a variable that can be accessed by any function in a program. A local variable is a variable which is only used by a certain portion of the program, for example one that is used only by one specific function.
 
-**Address:** The public key of a wallet, often also called wallet address.
+**Solidity:**
 
-**Smart Contract:** A program, containing one or several functions and variables, running on a blockchain.
+A programming language for the Ethereum blockchain. The code for the program, containing rules for syntax and semantic of the language describing the functions for the machine.
+
+**Address:**
+
+The public key of a wallet, often also called wallet address.
+
+**Smart Contract:**
+
+A program, containing one or several functions and variables, running on a blockchain.
 
 
 ## Specific Terminology
