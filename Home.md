@@ -6,9 +6,10 @@ Here we can create new pages to discuss ideas, plan stuff, or write some documen
 
 Brainstorming:
 * [Quick Analysis](Quick-Analysis)
+* [Program Idea](Program-Idea)
+* [Program Outline](Program-Outline)
 * [IDE for Solidity](IDE-for-Solidity)
 * [On-Chain Off-Chain](OnChain-OffChain)
-* [Program Outline](Program-Outline)
 * [Terminology](Terminology)
 
 Project:
