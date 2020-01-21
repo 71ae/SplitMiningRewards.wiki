@@ -8,7 +8,7 @@ Brainstorming:
 * [Quick Analysis](Quick-Analysis)
 * [IDE for Solidity](IDE-for-Solidity)
 * [On-Chain Off-Chain](OnChain-OffChain)
-* [Program Outline](Program Outline)
+* [Program Outline](Program-Outline)
 
 Project:
 * [Orga and Planning Board](https://github.com/71ae/SplitMiningRewards/projects/1)
