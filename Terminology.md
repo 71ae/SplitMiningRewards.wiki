@@ -23,6 +23,15 @@ A programming language for the Ethereum blockchain. The code for the program, co
 A program, containing one or several functions and variables, running on a blockchain.
 
 
+## Blockchain Terminology
+
+**Address:** The public key of a wallet, often also called wallet address.
+
+**Ether:** The name of the coins on a Ethereum blockchain (e.g. ETH, ETC). Ether are the native tokens of a Ethereum blockain. Additionally to those native tokens Ethereum blockchains allow the creation and operation of further ERC-20 tokens.
+
+**Gas:** Blockchain fees for any transaction on the blockchain. On Ethereum the Gas price is measured in Gwei, whereas 1 Gwei equals 0.000000001 Ether.
+
+
 ## Specific Terminology
 
 **Mining Facility:** The business, entity or person that runs the blockchain miner or blockchain mining farm.
@@ -30,9 +39,3 @@ A program, containing one or several functions and variables, running on a block
 **Costcenter:** The entity that owes the electricity costs for operating the mining facility.
 
 **Beneficiary:** Opposite to the costcenter, this is the entity that shall derive advantage from the mining, i.e. the payee, the recipient of the crypto coins mined, the taker of the donation, deducted by the expenses for the costcenter.
-
-**Address:** The public key of a wallet, often also called wallet address.
-
-**Ether:** The name of the coins on a Ethereum blockchain (e.g. ETH, ETC). Ether are the native tokens of a Ethereum blockain. Additionally to those native tokens Ethereum blockchains allow the creation and operation of further ERC-20 tokens.
-
-**Gas:** Blockchain fees for any transaction on the blockchain. On Ethereum the Gas price is measured in Gwei, whereas 1 Gwei equals 0.000000001 Ether.
