@@ -4,11 +4,11 @@
 
 Functions are little machines made of code that do specific things. They are the essential component parts of programs. Large programs normally consist of many functions that work together. A useful analogy is that just like a car is made of lots of different component parts that each do a specific thing, e.g. the engine that drives the car forwards, the headlights which light up the road, the switches and motors which open and close the windows, the cooling system that cools the engine etc, a program can be made of lots of different parts which each have a specific task to execute.
 
-	Since this smart contract we're building is a very small program, it may only consist of one function, such as in the proposal above.
+Since this smart contract we're building is a very small program, it may only consist of one function, such as in the proposal above.
 
-	Functions typically run linearly. They have a starting point and a finish point, and they work by executing one command after the other. Each command does a specific thing, e.g. writing something on the screen or storing a piece of data in a variable. Running a function means starting it, making it start doing its work by executing the commands it is made of one after the other.
+Functions typically run linearly. They have a starting point and a finish point, and they work by executing one command after the other. Each command does a specific thing, e.g. writing something on the screen or storing a piece of data in a variable. Running a function means starting it, making it start doing its work by executing the commands it is made of one after the other.
 
-	Functions can take input. This means that the function would need a certain piece of data to work with which needs to be given to the function whenever we run it. In the case of the draft described above, the function takes as input the electricity costs of the last month (or other time period), because it needs that data to calculate how much ether to transfer to the donation wallet.
+Functions can take input. This means that the function would need a certain piece of data to work with which needs to be given to the function whenever we run it. In the case of the draft described above, the function takes as input the electricity costs of the last month (or other time period), because it needs that data to calculate how much ether to transfer to the donation wallet.
 
 **Global Variable:**
 
