@@ -21,7 +21,8 @@ Problem 2:
 * Logs and their event data are not accessible from within contracts (not even from the contract that created them). If they should to be processed further, this may be done through an Oracle.
 
 Implementation Alternative:
-* The smart contract runs a pretty much empty payable fallback function when receiving the mining reward from the pool.
+* The smart contract runs a pretty much empty payable fallback function when receiving the mining reward from the pool. (Actually, better code style is implementing a `receive() external payable { }` function without the function keyword for the contract to receive Ether. Using payable fallback functions for receiving Ether is not recommended, since it would not fail on interface confusions.)
+
 * The received rewards are not processed at the time they are received. Instead, they just "sit" in the wallet address of the smart contract.
 * To execute calculations and the distribution to the costcenter and the beneficiary separate function calls to the smart contract need to be initiated from outside.
 * -> [Program Outline](Program-Outline)
