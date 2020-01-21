@@ -22,6 +22,10 @@ A programming language for the Ethereum blockchain. The code for the program, co
 
 A program, containing one or several functions and variables, running on a blockchain.
 
+**Oracle:**
+
+An oracle is a way for a blockchain or smart contract to interact with external data. Smart contracts contain the rules, and oracles provide them with the data they need to trigger and execute those rules. Outbound oracles work in the opposite direction, informing actors off-chain of events that occurred on-chain.
+
 
 ## Blockchain Terminology
 
