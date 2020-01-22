@@ -12,7 +12,6 @@ Brainstorming:
 * [IDE for Solidity](IDE-for-Solidity)
 * [On-Chain Off-Chain](OnChain-OffChain)
 * [How to call a function of a smart contract?](Calling-a-SmartContract)
-
 * [Terminology](Terminology)
 
 Project:
