@@ -8,8 +8,11 @@ Brainstorming:
 * [Quick Analysis](Quick-Analysis)
 * [Program Idea](Program-Idea)
 * [Program Outline](Program-Outline)
+* [Safe-guard and Maintenance Functions](Safeguard-and-Maintenance)
 * [IDE for Solidity](IDE-for-Solidity)
 * [On-Chain Off-Chain](OnChain-OffChain)
+* [How to call a function of a smart contract?](Calling-a-SmartContract)
+
 * [Terminology](Terminology)
 
 Project:
