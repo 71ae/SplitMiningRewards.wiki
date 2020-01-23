@@ -21,7 +21,7 @@ to split the coin balance of the contract (`address(this).balance`, in short `th
 
 * Restrictions have to be considered to limit the permission to call the splitAndPay function, since we want to have it run with the proper amount of electricity costs for the mining facility, and only once a month roughly, particularly at the time when the mining facility has received their utility bill.
 
-Therefore we will keep a hash table with the addresses of delegates to a boolean, indicating with a true that they have been authorised to perform data changing calls to the contract: `mapping(address => bool) delegates`.
+Therefore we will keep a hash table with the addresses of delegates to a boolean, a `true` indicating that they have been authorised to perform data changing calls to the contract: `mapping(address => bool) delegates`.
 
 Any function that will change state data on the contract or does some value transfers, e.g. actually sending out coins to the costcenter and the beneficiary, will use a require function to ensure valid entry conditions for the function, in this case that the call is initiated by one of the delegates: `require(delegates[msg.sender], "Permission was not delegated")`. We'll see later that we safe-guard several functions with this restriction and therefore will make this a `modifier onlyDelegates() { require(delegates[msg.sender]); _; }`.
 
