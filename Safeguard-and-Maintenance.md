@@ -30,8 +30,8 @@ Any function that will change state data on the contract or does some value tran
 ### Maintenance:
 
 * Having added restrictions as safe-guards for some specific functionality of the contract we need to add the possibility to change those restrictions:
-  * `function addDelegate(address payable _address) public onlyDelegates { delegates[_address] = true }`
-  * `function delDelegate(address payable _address) public onlyDelegates { if (delegates[_address]) { delegates[_address] = false } }`
+  * `function addDelegate(address _address) public onlyDelegates { delegates[_address] = true }`
+  * `function delDelegate(address _address) public onlyDelegates { if (delegates[_address]) { delegates[_address] = false } }`
 
 Note that the `constructor()` function of the contract shall set an initial delegate (e.g. `owner = msg.sender; delegates[owner] = true`). Otherwise we renounce from the possibility to use restricted functions ourselves. Also, when revoking delegates we should safe-guard that safe-guard itself not to remove a very last remaining delegate, leaving the list of allowed ones empty.
 
