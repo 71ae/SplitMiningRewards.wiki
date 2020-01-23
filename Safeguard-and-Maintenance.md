@@ -23,7 +23,7 @@ to split the coin balance of the contract (`address(this).balance`, in short `th
 
 Therefore we will keep a hash table with the addresses of delegates to a boolean, a `true` indicating that they have been authorised to perform data changing calls to the contract: `mapping(address => bool) delegates`.
 
-Any function that will change state data on the contract or does some value transfers, e.g. actually sending out coins to the costcenter and the beneficiary, will use a require function to ensure valid entry conditions for the function, in this case that the call is initiated by one of the delegates: `require(delegates[msg.sender], "Permission was not delegated")`. We'll see later that we safe-guard several functions with this restriction and therefore will make this a `modifier onlyDelegates() { require(delegates[msg.sender]); _; }`.
+Any function that will change state data on the contract or does some value transfers, e.g. actually sending out coins to the costcenter and the beneficiary, will use a require function to ensure valid entry conditions for the function, in this case that the call is initiated by one of the delegates: `require(delegates[msg.sender], "Permission was not delegated")`. We'll see later that we safe-guard several functions with this restriction and therefore will make this a `modifier onlyDelegates`.
 
 * As a non-technical but functional safe-guard, maybe even as a business use-case, we may want to add a withdraw function that sends all remaining funds to a pre-defined address (maybe the contract owner). This function shall be technically simple, as a last-resort method if anything goes wrong but we have accumulated a fair amount of wealth.
 
