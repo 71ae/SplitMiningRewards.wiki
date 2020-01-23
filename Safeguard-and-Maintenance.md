@@ -36,3 +36,5 @@ Any function that will change state data on the contract or does some value tran
 Note that the `constructor()` function of the contract shall set an initial delegate (e.g. `owner = msg.sender; delegates[owner] = true`). Otherwise we renounce from the possibility to use restricted functions ourselves. Also, when revoking delegates we should safe-guard that safe-guard itself not to remove a very last remaining delegate, leaving the list of allowed ones empty.
 
 * We don't want to hard-code the payee addresses for the costcenter and the beneficiary into the contract, we rather want to have them as state variables which we can set and change. For this we'll add updatePayees() functions and restrict their access using the modifier to our list of delegates.
+
+It makes sense to initiate those payee addresses with relevant wallet addresses when creating the contract, i.e. the constructor should take them as input.
