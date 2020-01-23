@@ -5,8 +5,8 @@ _Ideas and Brainstorming only, for now._
 **Main functions of the contract:**
 
 * As we learned in:
-  * https://github.com/71ae/SplitMiningRewards/wiki/Program-Idea
-  * https://github.com/71ae/SplitMiningRewards/wiki/Program-Outline
+  * [Program Idea](Program-Idea)
+  * [Program Outline](Program-Outline)
 * we'll have two main functions:
 
 `receive() external payable { }`
