@@ -18,6 +18,8 @@ Project:
 * [Orga and Planning Board](https://github.com/71ae/SplitMiningRewards/projects/1)
 * [Coding Board](https://github.com/71ae/SplitMiningRewards/projects/2)
 
+Let's start some actual coding:
+* [Code Draft 1](Code-Draft-1)
 
 
 ### Support
