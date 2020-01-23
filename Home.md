@@ -10,6 +10,7 @@ Brainstorming:
 * [Program Outline](Program-Outline)
 * [Safe-guard and Maintenance Functions](Safeguard-and-Maintenance)
 * [IDE for Solidity](IDE-for-Solidity)
+* [Solidity FAQs and Docs](Solidity-FAQ)
 * [On-Chain Off-Chain](OnChain-OffChain)
 * [How to call a function of a smart contract?](Calling-a-SmartContract)
 * [Terminology](Terminology)
