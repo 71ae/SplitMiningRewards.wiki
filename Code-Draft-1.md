@@ -111,4 +111,6 @@ Code written by-hand without support of an IDE, without any syntax checks, and w
 
 I have absolutely no idea if this actually can work, makes sense, is a rational architecture, or whatever doubts you can think of. My "experience" with Solidity and smart contracts so far is limited to reading some documentation. And maybe having a generally good grasp and a god-given gift for learning new programming languages pretty quickly.
 
+You are very encouraged to comment on this, and to edit and change this code stub for the better. I hope we can learn from each other, while progressing working on a mutual goal.
+
 Do not use. Provided without any warranty!
