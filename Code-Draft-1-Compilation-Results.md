@@ -14,9 +14,9 @@ Error:
 40:12: ParserError: Expected identifier but got '('
 receive() external payable
 
-Potential fixes:
 
--------------------------------------------------------------------------------
+
+
 
 Line 47 & 64:
 ```
@@ -28,17 +28,18 @@ Error:
         requires (_balance > 21000 gwei, "Not enough funds.");
 
 Potential fixes:
+
 ```
 _require_ (_balance > 21000 _wei_, "Not enough funds.");
 ```
--------------------------------------------------------------------------------
+
 
 40:12: ParserError: Expected identifier but got '('
 receive() external payable
 
-Potential fixes:
 
--------------------------------------------------------------------------------
+
+
 
 Line 58:
 ```
@@ -49,9 +50,9 @@ Error:
 58:14: ParserError: Expected identifier but got '('
     fallback () external payable { }
 
-Potential fixes:
 
--------------------------------------------------------------------------------
+
+
 
 Line 66:
 ```
@@ -62,9 +63,9 @@ Error:
 66:9: ParserError: Expected primary expression.
         payable(owner).transfer(_balance);
 
-Potential fixes:
 
--------------------------------------------------------------------------------
+
+
 
 Line 66:
 ```
@@ -79,9 +80,9 @@ Error:
 73:5: ParserError: Expected pragma, import directive or contract/interface/library definition.
     function addDelegate(address _newDelegate) public onlyDelegates
 
-Potential fixes:
 
--------------------------------------------------------------------------------
+
+
 
 Line 66:
 ```
@@ -104,6 +105,5 @@ Error:
 80:5: ParserError: Expected pragma, import directive or contract/interface/library definition.
     function delDelegate(address _removeDelegate) public onlyDelegates
 
-Potential fixes:
 
--------------------------------------------------------------------------------
+
