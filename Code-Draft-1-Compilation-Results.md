@@ -5,8 +5,11 @@ I am trying to compile the code in draft 1 and am listing errors and potential f
 Line 40:
 
 `receive() external payable`
+
 `{`
+
     `emit PaymentReceived(msg.sender, msg.value);`
+
 `}`
 
 Error:
