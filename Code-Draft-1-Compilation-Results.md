@@ -3,10 +3,12 @@
 I am trying to compile the code in draft 1 and am listing errors and potential fixes here.
 
 Line 40:
+```
 receive() external payable
 {
     emit PaymentReceived(msg.sender, msg.value);
 }
+```
 
 Error:
 40:12: ParserError: Expected identifier but got '('
@@ -17,15 +19,18 @@ Potential fixes:
 _________________________________________________________
 
 Line 47 & 64:
+```
 requires (_balance > 21000 gwei, "Not enough funds.");
+```
 
 Error:
 47:36: ParserError: Expected ',' but got identifier
         requires (_balance > 21000 gwei, "Not enough funds.");
 
 Potential fixes:
+```
 _require_ (_balance > 21000 _wei_, "Not enough funds.");
-
+```
 _________________________________________________________
 
 40:12: ParserError: Expected identifier but got '('
@@ -36,7 +41,9 @@ Potential fixes:
 _________________________________________________________
 
 Line 58:
+```
 fallback () external payable { }
+```
 
 Error:
 58:14: ParserError: Expected identifier but got '('
@@ -47,7 +54,9 @@ Potential fixes:
 _________________________________________________________
 
 Line 66:
+```
 payable(owner).transfer(_balance);
+```
 
 Error:
 66:9: ParserError: Expected primary expression.
@@ -58,11 +67,13 @@ Potential fixes:
 _________________________________________________________
 
 Line 66:
+```
 function addDelegate(address _newDelegate) public onlyDelegates
 {
     delegates[_newDelegate] = true;
     emit DelegationChanged(msg.sender, _newDelegate, "added as new delegate.");
 }
+```
 
 Error:
 73:5: ParserError: Expected pragma, import directive or contract/interface/library definition.
