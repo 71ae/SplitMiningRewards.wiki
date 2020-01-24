@@ -3,10 +3,11 @@
 I am trying to compile the code in draft 1 and am listing errors and potential fixes here.
 
 Line 40:
-receive() external payable
+
+`receive() external payable
 {
     emit PaymentReceived(msg.sender, msg.value);
-}
+}`
 
 Error:
 40:12: ParserError: Expected identifier but got '('
