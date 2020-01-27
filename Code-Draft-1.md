@@ -56,9 +56,9 @@ contract SplitMiningRewards {
     }
 
     // Our main business logic goes in here.
-    function splitAndPay(uint cost) public onlyDelegates {
+    function splitAndPay(uint cost) public onlyDelegates() {
         uint _balance = this.balance;
-        requires (_balance > 21000 gwei, "Not enough funds.");
+        require(_balance > 21000 gwei, "Not enough funds.");
         // Here the main function of this program shall be coded in.
         // All the rest you can actually see here is just "overhead". Boo.
     }
@@ -75,7 +75,7 @@ contract SplitMiningRewards {
     function withdrawAll() public {
         require(msg.sender == owner, "No access if you're not the owner.");
         uint _balance = this.balance;
-        requires (_balance > 21000 gwei, "Not enough funds.");
+        require(_balance > 21000 gwei, "Not enough funds.");
         // TO-DO: emit an event
         payable(owner).transfer(_balance);
         }
@@ -84,13 +84,13 @@ contract SplitMiningRewards {
     // MAINTENANCE
 
     // Maintenance: add delegate 'newDelegate'
-    function addDelegate(address _newDelegate) public onlyDelegates {
+    function addDelegate(address _newDelegate) public onlyDelegates() {
         delegates[_newDelegate] = true;
         emit DelegationChanged(msg.sender, _newDelegate, "added as new delegate.");
     }
 
     // Maintenance: delete delegate 'removeDelegate'
-    function delDelegate(address _removeDelegate) public onlyDelegates {
+    function delDelegate(address _removeDelegate) public onlyDelegates() {
         // TO-DO: add additional safe-guard here not to delete the last remaining delegate!
         // Within this code, delegates[] is a hash table, which does not allow counting its members.
         // We'll have to think about different options. Otherwise we may lose access to the main functionality.
