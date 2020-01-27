@@ -106,4 +106,11 @@ Error:
     function delDelegate(address _removeDelegate) public onlyDelegates
 
 
+# Corrections
 
+* Change `requires()` to `require()`.
+* Using the modifier `onlyDelegates()` (with brackets) in the function headers.
+
+incorporated into the [code draft](Code-Draft-1).
+
+Feel free to correct the code directly on the wiki page if you have suggestions for corrections. ;-)
