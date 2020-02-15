@@ -8,7 +8,7 @@ The values of the constants `transaction_fee` and `minimum_donation` only have t
 
 ```
     address payable costcenter; // the wallet which we send the money to cover the electricity costs to
-    address payable beneficiary = 0x14723A09ACff6D2A60DcdF7aA4AFf308FDDC160C; // the address to send the donations to
+    address payable beneficiary; // the address to send the donations to
 
     // Constants:
     uint transaction_fee = 1000 wei;   // estimated fee for sending rewards to the beneficiary address
